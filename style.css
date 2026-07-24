@@ -1,0 +1,62 @@
+*{
+    background-color: #0c0303;
+    color: white;
+}
+
+
+.studentForm input{
+    margin: 10px;
+    color: white;
+    border: 2px solid;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.studentForm label{
+    font-size: 20px; 
+}
+.submitbtn ,.edit,#filterbtn{
+    background-color: rgb(17, 17, 70);
+    size: 50px 30px;
+    border-radius: 4px;
+    border: none;
+    font-size: 16px;
+    padding: 10px 10px;
+    margin: 10px ;
+    cursor: pointer;
+    text-align: center;
+}
+.delete {
+    background-color: rgb(85, 5, 5);
+    size: 50px 30px;
+    border-radius: 4px;
+    border: none;
+    font-size: 16px;
+    padding: 10px 10px;
+    margin: 10px ;
+    cursor: pointer;
+    text-align: center;
+
+}
+
+.submitbtn:active ,.edit:active,#filterbtn:active,.delete:active{
+    transform: scale(0.9);
+}
+/* #save{
+    background-color: rgb(17, 70, 21);
+    size: 50px 30px;
+    border-radius: 4px;
+    border: none;
+    font-size: 16px;
+    padding: 10px 10px;
+    margin: 10px ;
+    cursor: pointer;
+    text-align: center;
+} */
+
+#disclaimer{
+   color: rgb(209, 192, 192);
+}
+
+table, th, td {
+  border: 1px solid;
+}
